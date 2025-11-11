@@ -1,0 +1,2 @@
+# Introduction-to-Python-Temperature-Converter-With-Range-Classification
+This Python program takes a temperature input in Celsius, converts it from string to float (Type Conversion), and classifies the weather condition using Conditional Control Structures (if, elif, else). If the temperature is below 10°C, it prints “It’s Cold.”; between 10°C and 30°C, it prints “It’s Moderate.”; otherwise, it prints “It’s Hot.”
